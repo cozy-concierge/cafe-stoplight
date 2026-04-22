@@ -1,0 +1,15 @@
+# Ignore local images
+backgrounds/*.png
+backgrounds/*.jpg
+backgrounds/*.jpeg
+backgrounds/*.gif
+
+# Ignore generated RSS
+rss.xml
+
+# IDE
+.vscode/
+*.swp
+
+# OS
+.DS_Store

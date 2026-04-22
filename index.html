@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cafe stoplight | Comic Artist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="scattered-bg"></div>
+  <header>
+    <h1>cafe stoplight</h1>
+    <p class="tagline">comic imprint</p>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <div class="gallery-container">
+        <img id="gallery-image" src="images/" alt="Gallery artwork">
+      </div>
+      <div class="gallery-controls">
+        <button id="prev-btn">← Back</button>
+        <button id="random-btn">Random</button>
+        <button id="next-btn">Next →</button>
+      </div>
+      <p class="gallery-counter"><span id="current-index">1</span> / <span id="total-images">0</span></p>
+    </section>
+
+    <section class="support">
+      <a href="https://www.patreon.com/" target="_blank" class="btn patreon-btn">Support on Patreon</a>
+      <a href="https://www.buymeacoffee.com/" target="_blank" class="btn coffee-btn">Buy Me a Coffee</a>
+    </section>
+
+    <section class="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" action="mailto:@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <a href="#" class="external-link">Visit our other brand →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 cafe stoplight. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
